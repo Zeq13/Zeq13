@@ -1,21 +1,28 @@
-### Olá DV'S 👋 <h1>
-  
+# Olá, eu sou Izequias Barboza da Silva
 
-**Zeq13/Zeq13** É UM ✨ DESENVOLVEDOR FRONT END ✨ `README.md` 
+Estudante de Engenharia de Software (3º ano, Descomplica — formatura dez/2029) · Enfermeiro · Professor de Tecnologia e Robótica
 
-#QUEM SOU EU <h5>
+## O que eu faço
 
-- 🔭 Estudante de programação  ...
-- 🌱 Atualmente estou Cursando Desenvolvimento front end na instituição SENAC ...
-- 👯 Estagiário em empresas como programador ...
-- 🤔 Disponivel para propostas  ...
-- 💬 Pergunte-me algo ...
+- Front-end (HTML/CSS/JS) e automações com IA
+- Python/back-end em evolução (APIs, FastAPI)
+- Agentes de IA no desenvolvimento (Cursor, Claude Code) com revisão e testes
+- Experiência em enfermagem
+- Professor de Tecnologia e Robótica em escola estadual (7º ano) e de alemão A1
 
+## Formação
 
-- 📫 ## Contato (11)93152-0823: 
-- 
-- 😄 Male: 
-- 
-- ⚡ Professor de violão classico: 
+- Engenharia de Software EAD — Descomplica (5º período; DevOps II 7,0 · IoT 7,5)
+- Enfermagem (reconhecimento na Itália em andamento)
 
- 
+## Idiomas
+
+Português nativo · Espanhol fluente · Inglês intermediário · Alemão B1 · Italiano B1
+
+## Busco
+
+Estágio remoto em desenvolvimento de software, healthtech e times globais.
+
+## Contato
+
+sizequias@gmail.com · São Paulo, Brasil
